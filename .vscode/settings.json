@@ -1,0 +1,9 @@
+{
+    
+  "code-runner.executorMap": {
+    "typescript": "npx.cmd playwright test"
+  },
+  "code-runner.cwd": "$workspaceRoot",
+  "code-runner.runInTerminal": true
+
+}
